@@ -10,7 +10,7 @@ comandos.
    el contenido de esta carpeta.
    index.html debe quedar directamente en la raíz, no dentro de otra carpeta.
 4. En GitHub Desktop escribe un resumen, por ejemplo:
-   agregar el pétalo secreto de petal
+   agregar el sol secreto de Ali
 5. Presiona "Commit to main" y después "Push origin".
 6. Espera uno o dos minutos mientras GitHub Pages actualiza la página.
 7. Si todavía aparece la versión anterior, presiona Ctrl + F5 o ábrela en una
@@ -25,21 +25,47 @@ La página necesita conexión a internet porque usa el reproductor oficial de
 Spotify. Ali debe tocar "entrar y escuchar" una vez. Después, al cambiar de
 álbum o elegir una canción, la página intentará reproducirla automáticamente.
 
-El reproductor de Spotify ahora se ve en la esquina inferior. Si el navegador
-evita que el sonido empiece solo, basta con tocar el botón de reproducción
-dentro de ese reproductor. También hay un enlace "abrir Spotify".
+El reproductor de Spotify se ve en la esquina inferior. Los 12 enlaces de
+petal fueron revisados uno por uno y apuntan a su canción correcta. La página
+intenta iniciar cada pista varias veces; aun así, Safari, Chrome o Spotify
+pueden impedir el sonido automático por sus reglas de reproducción.
+
+Para resolverlo hay un botón grande dentro de cada tarjeta que dice
+"toca para activar esta canción". Ese segundo toque ocurre directamente sobre
+la pista elegida y permite iniciar el audio cuando el navegador lo bloqueó.
+También se puede usar el botón ▶ del reproductor o el enlace "abrir Spotify".
 
 Las 12 canciones de petal están activadas. Al seleccionar cualquiera, el
 reproductor carga su pista de Spotify y aparece una interpretación diferente
-de lo que transmite.
+de lo que transmite. Cada nota ahora tiene dos partes: "lo que expresa" y
+"si alguna vez nos pasa". La segunda no intenta volver romántico todo; propone
+una forma concreta de hablar, reparar la confianza, poner límites o cuidarse.
 
 ENTRADA ESPECIAL DE PETAL
 
 Petal ya no aparece en el carrusel normal de álbumes. Después de tocar
 "entrar y escuchar" verás caer un pétalo plateado en la pantalla. Tócalo y
 aparecerá la entrada negra y plateada con una flor naciendo bajo el concreto.
-Toca la flor central para abrir la playlist secreta. La transición está
+Ahora también caen pétalos alrededor mientras aparece una carta íntima para
+Ali. Toca la flor central: el concreto se abre, aparece por un momento la
+portada de petal y después entra la playlist secreta. La transición está
 preparada tanto para computadora como para celular.
+
+EL SOL SECRETO DESPUÉS DE PETAL
+
+Cuando cierres la playlist de petal regresarás al inicio y aparecerá solamente
+un sol luminoso. La foto de Ali todavía no se muestra. Al tocar ese sol se abre
+una escena nueva y comienza intro (end of the world).
+
+Dentro de la escena Ali aparece como el sol central. Los ocho álbumes giran a
+su alrededor y, cuando uno llega a la parte superior, cambian el color del
+fondo, el texto breve y las canciones visibles.
+
+La nota especial está conectada al tiempo real del reproductor: empieza a
+escribirse alrededor del segundo 50, cinco segundos antes de la parte favorita,
+y termina cerca del segundo 89 con la respuesta para Ali. Si el navegador no
+inicia la música, toca el botón inferior "toca para activar su canción
+favorita"; al reiniciarla también se reinicia la nota.
 
 IMÁGENES
 

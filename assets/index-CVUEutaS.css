@@ -25,7 +25,8 @@ body {
   overflow-x: hidden;
 }
 body.journal-open,
-body.petal-gate-open {
+body.petal-gate-open,
+body.solar-memory-open {
   overflow: hidden;
 }
 button,
@@ -50,7 +51,8 @@ img {
 }
 .memory-archive {
   isolation: isolate;
-  background: radial-gradient(
+  background:
+    radial-gradient(
       circle at 50% 40%,
       color-mix(in srgb, var(--era-pale) 19%, transparent),
       transparent 31rem
@@ -79,7 +81,8 @@ img {
 }
 .memory-archive:before {
   background-color: #0000;
-  background-image: linear-gradient(90deg, #ffffff06 1px, #0000 1px),
+  background-image:
+    linear-gradient(90deg, #ffffff06 1px, #0000 1px),
     linear-gradient(#ffffff06 1px, #0000 1px);
   background-position:
     0 0,
@@ -318,7 +321,8 @@ img {
   transform: translateY(11%);
 }
 .main-vinyl {
-  background: radial-gradient(circle, #0000 0 7%, #0b0b0d 7.4% 7.9%, #0000 8.2%),
+  background:
+    radial-gradient(circle, #0000 0 7%, #0b0b0d 7.4% 7.9%, #0000 8.2%),
     repeating-radial-gradient(
       circle,
       #080809 0 2px,
@@ -704,7 +708,8 @@ img {
   z-index: 130;
   color: #2f2526;
   text-align: center;
-  background: radial-gradient(circle at 50% 46%, #ffffffc2, #0000 26rem),
+  background:
+    radial-gradient(circle at 50% 46%, #ffffffc2, #0000 26rem),
     linear-gradient(145deg, #f5d7d4, #fff4e8 54%, #e8a7a2);
   flex-direction: column;
   justify-content: center;
@@ -859,7 +864,8 @@ img {
   transform: rotate(12deg);
 }
 .falling-petal-visual i {
-  background: linear-gradient(118deg, #ffffffbf, transparent 32%),
+  background:
+    linear-gradient(118deg, #ffffffbf, transparent 32%),
     linear-gradient(150deg, #f1eee8, #aaa69f 55%, #4b4946);
   border: 1px solid #ffffffa1;
   border-radius: 92% 18% 82% 28%;
@@ -920,6 +926,652 @@ img {
   font-size: 0.86rem;
   font-weight: 400;
 }
+.solar-teaser {
+  z-index: 106;
+  color: #fff2bd;
+  cursor: pointer;
+  background: transparent;
+  border-radius: 50%;
+  place-items: center;
+  width: clamp(6.8rem, 10vw, 9rem);
+  aspect-ratio: 1;
+  padding: 0;
+  animation: 1.2s cubic-bezier(0.16, 0.82, 0.22, 1) solar-teaser-arrive both;
+  display: grid;
+  position: fixed;
+  top: clamp(6rem, 16vh, 10rem);
+  right: clamp(1.4rem, 7vw, 7rem);
+  filter: drop-shadow(0 0 2rem #ffd36b85);
+}
+.solar-teaser:before,
+.solar-teaser:after {
+  content: "";
+  pointer-events: none;
+  border: 1px solid #ffe5a45c;
+  border-radius: 50%;
+  animation: 2.8s ease-out infinite solar-teaser-wave;
+  position: absolute;
+  inset: -0.7rem;
+}
+.solar-teaser:after {
+  animation-delay: -1.4s;
+}
+.solar-teaser-rays {
+  background: repeating-conic-gradient(
+    from 0deg,
+    #ffe39d 0 5deg,
+    transparent 5deg 22.5deg
+  );
+  border-radius: 50%;
+  animation: 18s linear infinite spin;
+  position: absolute;
+  inset: -20%;
+  -webkit-mask-image: radial-gradient(
+    circle,
+    transparent 0 45%,
+    #000 47% 68%,
+    transparent 70%
+  );
+  mask-image: radial-gradient(
+    circle,
+    transparent 0 45%,
+    #000 47% 68%,
+    transparent 70%
+  );
+}
+.solar-teaser-core {
+  background: radial-gradient(
+    circle at 36% 30%,
+    #fff9d2,
+    #ffc750 46%,
+    #f0842d 72%
+  );
+  border: 1px solid #fff3bc;
+  border-radius: 50%;
+  width: 62%;
+  aspect-ratio: 1;
+  animation: 2.8s ease-in-out infinite solar-core-breathe;
+  box-shadow:
+    inset 0.5rem 0.35rem 1rem #fff7,
+    0 0 1.3rem #ffd66c,
+    0 0 3.5rem #ffab3875;
+}
+.solar-memory {
+  --solar-deep: #2a0808;
+  --solar-mid: #7e1717;
+  --solar-soft: #d84a42;
+  --solar-pale: #f4aa91;
+  --solar-accent: #ff8a78;
+  z-index: 132;
+  color: #fffaf2;
+  pointer-events: none;
+  visibility: hidden;
+  opacity: 0;
+  background:
+    radial-gradient(
+      circle at 37% 58%,
+      color-mix(in srgb, var(--solar-accent) 31%, transparent),
+      transparent 25rem
+    ),
+    radial-gradient(
+      circle at 86% 14%,
+      color-mix(in srgb, var(--solar-pale) 20%, transparent),
+      transparent 22rem
+    ),
+    linear-gradient(
+      145deg,
+      color-mix(in srgb, var(--solar-deep) 94%, #030306),
+      var(--solar-mid)
+    );
+  grid-template-columns: minmax(31rem, 1.15fr) minmax(18rem, 0.72fr);
+  grid-template-rows: auto 1fr;
+  gap: clamp(1rem, 3vw, 3.2rem);
+  min-height: 100svh;
+  padding: clamp(1.3rem, 3vw, 3.2rem);
+  transition:
+    opacity 0.7s ease,
+    visibility 0s 0.7s,
+    background 1.8s ease;
+  display: grid;
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+}
+.solar-memory.open {
+  pointer-events: auto;
+  visibility: visible;
+  opacity: 1;
+  transition-delay: 0s;
+}
+.solar-memory:before {
+  content: "";
+  opacity: 0.18;
+  pointer-events: none;
+  background-image:
+    linear-gradient(90deg, #fff1 1px, transparent 1px),
+    linear-gradient(#fff1 1px, transparent 1px);
+  background-size: 5rem 5rem;
+  position: absolute;
+  inset: 0;
+  -webkit-mask-image: radial-gradient(circle at 37% 58%, #000, transparent 68%);
+  mask-image: radial-gradient(circle at 37% 58%, #000, transparent 68%);
+}
+.solar-memory.lyric-moment {
+  background:
+    radial-gradient(circle at 37% 58%, #ffb27552, transparent 28rem),
+    radial-gradient(circle at 50% 50%, #7e171748, transparent 60%),
+    linear-gradient(145deg, #210606, #751515 62%, #2c0808);
+}
+.solar-stars {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+}
+.solar-stars i {
+  opacity: 0.2;
+  background: currentColor;
+  border-radius: 50%;
+  width: 3px;
+  height: 3px;
+  animation: 2.8s ease-in-out infinite solar-star-twinkle;
+  position: absolute;
+  box-shadow: 0 0 0.8rem currentColor;
+}
+.solar-close {
+  z-index: 12;
+  color: #fffaf2;
+  cursor: pointer;
+  background: #0003;
+  border: 1px solid #ffffff3d;
+  border-radius: 50%;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  font-family: var(--serif);
+  font-size: 1.7rem;
+  transition: 0.25s ease;
+  display: grid;
+  position: absolute;
+  top: 1.2rem;
+  right: 1.2rem;
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+.solar-close:hover {
+  background: #ffffff17;
+  transform: rotate(8deg);
+}
+.solar-heading {
+  z-index: 3;
+  grid-column: 1 / -1;
+  max-width: 55rem;
+  position: relative;
+}
+.solar-heading p {
+  letter-spacing: 0.18em;
+  text-transform: lowercase;
+  opacity: 0.68;
+  margin: 0 0 0.55rem;
+  font-size: 0.56rem;
+}
+.solar-heading h2 {
+  text-wrap: balance;
+  letter-spacing: -0.055em;
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(2.8rem, 5.2vw, 6rem);
+  font-weight: 400;
+  line-height: 0.86;
+}
+.solar-heading h2 em {
+  color: var(--solar-accent);
+  font-weight: 400;
+  transition: color 1.5s ease;
+}
+.solar-heading > span {
+  opacity: 0.68;
+  max-width: 34rem;
+  margin-top: 0.8rem;
+  font-family: var(--serif);
+  font-size: 0.86rem;
+  line-height: 1.45;
+  display: block;
+}
+.solar-orbit-stage {
+  z-index: 3;
+  grid-column: 1;
+  grid-row: 2;
+  place-self: center;
+  place-items: center;
+  width: min(52vw, 43rem);
+  aspect-ratio: 1;
+  display: grid;
+  position: relative;
+}
+.solar-orbit-stage:before,
+.solar-orbit-stage:after {
+  content: "";
+  pointer-events: none;
+  border: 1px solid #ffffff20;
+  border-radius: 50%;
+  position: absolute;
+  inset: 8%;
+  box-shadow:
+    0 0 0 2.5rem #ffffff06,
+    0 0 0 5rem #ffffff03;
+}
+.solar-orbit-stage:after {
+  border-style: dashed;
+  inset: 23%;
+  animation: 28s linear infinite spin;
+  box-shadow: none;
+}
+.solar-orbit-track {
+  --orbit-radius: min(20vw, 17rem);
+  width: 100%;
+  height: 100%;
+  transition: transform 1.8s cubic-bezier(0.18, 0.82, 0.2, 1);
+  position: absolute;
+  inset: 0;
+  transform: rotate(var(--orbit-turn));
+}
+.solar-orbit-album {
+  z-index: 2;
+  width: clamp(3.7rem, 7vw, 6.1rem);
+  aspect-ratio: 1;
+  transition:
+    opacity 0.8s ease,
+    filter 0.8s ease;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(var(--album-angle))
+    translateY(calc(var(--orbit-radius) * -1));
+}
+.solar-orbit-album img {
+  object-fit: cover;
+  border: 1px solid #ffffff5c;
+  border-radius: 0.65rem;
+  width: 100%;
+  height: 100%;
+  transition:
+    transform 1.8s cubic-bezier(0.18, 0.82, 0.2, 1),
+    box-shadow 0.8s ease;
+  transform: rotate(var(--counter-angle));
+  box-shadow: 0 0.8rem 2rem #0008;
+}
+.solar-orbit-album small {
+  color: #fff;
+  text-align: center;
+  white-space: nowrap;
+  background: #0505059e;
+  border: 1px solid #ffffff24;
+  border-radius: 999px;
+  margin-top: 0.45rem;
+  padding: 0.24rem 0.5rem;
+  font-size: 0.44rem;
+  transition:
+    transform 1.8s cubic-bezier(0.18, 0.82, 0.2, 1),
+    opacity 0.6s ease;
+  display: block;
+  transform: rotate(var(--counter-angle));
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+.solar-orbit-album:not(.active) {
+  opacity: 0.62;
+  filter: saturate(0.72);
+}
+.solar-orbit-album.active {
+  z-index: 5;
+  opacity: 1;
+  filter: saturate(1.2);
+}
+.solar-orbit-album.active img {
+  transform: rotate(var(--counter-angle)) scale(1.2);
+  box-shadow:
+    0 0 0 0.28rem color-mix(in srgb, var(--solar-accent) 60%, transparent),
+    0 0 2.4rem var(--solar-accent),
+    0 1.2rem 3rem #000b;
+}
+.ali-sun-core {
+  z-index: 6;
+  color: #fff;
+  cursor: pointer;
+  background: transparent;
+  border-radius: 50%;
+  place-items: center;
+  width: min(20vw, 15.5rem);
+  aspect-ratio: 1;
+  padding: 0;
+  display: grid;
+  position: relative;
+  filter: drop-shadow(
+    0 0 2.2rem color-mix(in srgb, var(--solar-accent) 72%, transparent)
+  );
+}
+.ali-sun-rays {
+  background: repeating-conic-gradient(#fff4c4 0 4deg, transparent 4deg 16deg);
+  border-radius: 50%;
+  animation: 42s linear infinite spin;
+  position: absolute;
+  inset: -26%;
+  -webkit-mask-image: radial-gradient(
+    circle,
+    transparent 0 45%,
+    #000 47% 70%,
+    transparent 72%
+  );
+  mask-image: radial-gradient(
+    circle,
+    transparent 0 45%,
+    #000 47% 70%,
+    transparent 72%
+  );
+}
+.ali-sun-core > img {
+  object-fit: cover;
+  object-position: center 46%;
+  border: 2px solid #fff4ce;
+  border-radius: 50%;
+  width: 100%;
+  height: 100%;
+  transition:
+    box-shadow 1.2s ease,
+    transform 0.35s ease;
+  box-shadow:
+    0 0 0 0.65rem color-mix(in srgb, var(--solar-accent) 35%, transparent),
+    0 0 3rem var(--solar-accent),
+    inset 0 0 2rem #fff6;
+}
+.ali-sun-core:hover > img {
+  transform: scale(1.035);
+}
+.solar-memory.lyric-moment .ali-sun-core > img {
+  animation: 2.4s ease-in-out infinite ali-sun-heartbeat;
+  box-shadow:
+    0 0 0 0.75rem #ffbc7552,
+    0 0 3rem #ffad67,
+    0 0 8rem #ff795c9c;
+}
+.ali-sun-label {
+  text-align: center;
+  background: #100809cc;
+  border: 1px solid #ffffff36;
+  border-radius: 999px;
+  min-width: 8.5rem;
+  padding: 0.4rem 0.75rem;
+  position: absolute;
+  bottom: -1.25rem;
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+.ali-sun-label strong,
+.ali-sun-label small {
+  display: block;
+}
+.ali-sun-label strong {
+  font-family: var(--serif);
+  font-size: 0.82rem;
+  font-weight: 400;
+}
+.ali-sun-label small {
+  opacity: 0.58;
+  margin-top: 0.08rem;
+  font-size: 0.43rem;
+}
+.solar-era-card {
+  z-index: 4;
+  grid-column: 2;
+  grid-row: 2;
+  align-self: start;
+  background: color-mix(in srgb, var(--solar-deep) 68%, transparent);
+  border: 1px solid #ffffff30;
+  border-radius: 1.5rem;
+  padding: clamp(1.2rem, 2.4vw, 2.2rem);
+  animation: 1s cubic-bezier(0.18, 0.8, 0.2, 1) solar-card-change both;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 1.4rem 4rem #0006;
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+}
+.solar-era-card:before {
+  content: "";
+  opacity: 0.45;
+  background: var(--solar-accent);
+  width: 9rem;
+  height: 9rem;
+  position: absolute;
+  top: -5rem;
+  right: -3rem;
+  filter: blur(3rem);
+}
+.solar-era-card > span {
+  letter-spacing: 0.13em;
+  opacity: 0.65;
+  font-size: 0.48rem;
+}
+.solar-era-card h3 {
+  letter-spacing: -0.045em;
+  margin: 0.4rem 0 0;
+  font-family: var(--serif);
+  font-size: clamp(2.2rem, 4vw, 4.8rem);
+  font-style: italic;
+  font-weight: 400;
+  line-height: 0.88;
+}
+.solar-era-card q {
+  color: color-mix(in srgb, var(--solar-pale) 84%, white);
+  margin-top: 1rem;
+  font-family: var(--serif);
+  font-size: 0.92rem;
+  font-style: italic;
+  line-height: 1.45;
+  display: block;
+}
+.solar-song-cloud {
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 1.1rem;
+  display: flex;
+}
+.solar-song-cloud span {
+  background: #ffffff0e;
+  border: 1px solid #ffffff26;
+  border-radius: 999px;
+  padding: 0.38rem 0.65rem;
+  font-size: 0.5rem;
+  animation: 0.7s ease both solar-song-appear;
+}
+.solar-song-cloud span:nth-child(2) {
+  animation-delay: 0.12s;
+}
+.solar-song-cloud span:nth-child(3) {
+  animation-delay: 0.24s;
+}
+.solar-timed-note {
+  z-index: 5;
+  grid-column: 2;
+  grid-row: 2;
+  align-self: end;
+  opacity: 0;
+  background: linear-gradient(#ffffff6b, transparent), #f5efe4;
+  color: #37282a;
+  border-radius: 1.15rem;
+  min-height: 11rem;
+  padding: clamp(1rem, 2vw, 1.55rem);
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s cubic-bezier(0.18, 0.8, 0.2, 1);
+  position: relative;
+  transform: translateY(1.2rem) rotate(1deg);
+  box-shadow: 0 1.3rem 3.5rem #0005;
+}
+.solar-timed-note:before {
+  content: "";
+  opacity: 0.18;
+  pointer-events: none;
+  background-image: repeating-linear-gradient(
+    transparent 0 1.55rem,
+    #a28d86 1.59rem 1.62rem
+  );
+  position: absolute;
+  inset: 0;
+}
+.solar-timed-note.visible {
+  opacity: 1;
+  transform: translateY(0) rotate(-1deg);
+}
+.solar-timed-note > * {
+  position: relative;
+}
+.solar-timed-note small {
+  color: #8b4446;
+  font-size: 0.52rem;
+}
+.solar-lyric-cue {
+  color: #811d24;
+  margin: 0.45rem 0 0;
+  font-family: var(--serif);
+  font-size: clamp(1.3rem, 2.3vw, 2.25rem);
+  font-style: italic;
+  line-height: 1;
+}
+.solar-written-note {
+  min-height: 4.8rem;
+  margin: 0.7rem 0 0;
+  font-family: var(--serif);
+  font-size: clamp(0.76rem, 1vw, 0.9rem);
+  line-height: 1.58;
+}
+.solar-written-note:after {
+  content: "";
+  background: #8b4446;
+  width: 1px;
+  height: 1em;
+  margin-left: 0.18rem;
+  animation: 0.85s steps(1) infinite solar-caret;
+  display: inline-block;
+  vertical-align: -0.1em;
+}
+.solar-timed-note > strong {
+  color: #8b1d25;
+  margin-top: 0.55rem;
+  font-family:
+    Comic Sans MS,
+    cursive;
+  font-size: 0.8rem;
+  font-weight: 400;
+  animation: 0.9s ease both solar-signature;
+  display: block;
+  transform: rotate(-2deg);
+}
+.solar-play-control {
+  z-index: 8;
+  color: #fffaf2;
+  text-align: left;
+  cursor: pointer;
+  background: #080608d9;
+  border: 1px solid #ffffff38;
+  border-radius: 999px;
+  align-items: center;
+  gap: 0.65rem;
+  min-width: 17rem;
+  padding: 0.48rem 0.75rem 0.48rem 0.52rem;
+  display: flex;
+  position: absolute;
+  right: clamp(1.2rem, 3vw, 3.2rem);
+  bottom: clamp(1rem, 2vw, 2rem);
+  box-shadow: 0 0.8rem 2.5rem #0007;
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+.solar-play-control > i {
+  color: #321d1b;
+  background: var(--solar-accent);
+  border-radius: 50%;
+  flex: none;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  font-size: 0.75rem;
+  font-style: normal;
+  display: grid;
+}
+.solar-play-control strong,
+.solar-play-control small {
+  display: block;
+}
+.solar-play-control strong {
+  font-family: var(--serif);
+  font-size: 0.72rem;
+  font-weight: 400;
+}
+.solar-play-control small {
+  opacity: 0.58;
+  margin-top: 0.12rem;
+  font-size: 0.45rem;
+}
+.solar-play-control.needs-tap > i {
+  animation: 1.6s ease-in-out infinite song-play-pulse;
+}
+@keyframes solar-teaser-arrive {
+  0% {
+    opacity: 0;
+    transform: translateY(2rem) scale(0.45) rotate(-20deg);
+  }
+}
+@keyframes solar-teaser-wave {
+  0% {
+    opacity: 0.7;
+    transform: scale(0.65);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.45);
+  }
+}
+@keyframes solar-core-breathe {
+  50% {
+    transform: scale(1.06);
+    filter: brightness(1.12);
+  }
+}
+@keyframes solar-star-twinkle {
+  50% {
+    opacity: 0.92;
+    transform: scale(1.8);
+  }
+}
+@keyframes solar-card-change {
+  0% {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+}
+@keyframes solar-song-appear {
+  0% {
+    opacity: 0;
+    transform: translateY(0.5rem);
+  }
+}
+@keyframes ali-sun-heartbeat {
+  50% {
+    transform: scale(1.025);
+  }
+}
+@keyframes solar-caret {
+  50% {
+    opacity: 0;
+  }
+}
+@keyframes solar-signature {
+  0% {
+    opacity: 0;
+    transform: translateY(0.5rem) rotate(-4deg);
+  }
+}
 @keyframes falling-petal-arrive {
   0% {
     opacity: 0;
@@ -962,7 +1614,8 @@ img {
   pointer-events: none;
   visibility: hidden;
   opacity: 0;
-  background: radial-gradient(circle at 22% 18%, #ffffff12, transparent 22rem),
+  background:
+    radial-gradient(circle at 22% 18%, #ffffff12, transparent 22rem),
     radial-gradient(circle at 76% 74%, #77736d1a, transparent 27rem), #030303;
   place-items: center;
   padding: clamp(1.2rem, 4vw, 4.5rem);
@@ -978,7 +1631,8 @@ img {
   content: "";
   opacity: 0.2;
   pointer-events: none;
-  background-image: linear-gradient(90deg, #ffffff0c 1px, transparent 1px),
+  background-image:
+    linear-gradient(90deg, #ffffff0c 1px, transparent 1px),
     linear-gradient(#ffffff0c 1px, transparent 1px);
   background-size: 4.5rem 4.5rem;
   position: absolute;
@@ -1003,6 +1657,61 @@ img {
   visibility: visible;
   opacity: 1;
   transition-delay: 0s;
+}
+.gate-petal-rain {
+  z-index: 1;
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.gate-petal-rain i {
+  opacity: 0;
+  background: linear-gradient(145deg, #f3f0ea, #77736d 66%, #272625);
+  border: 1px solid #ffffff42;
+  border-radius: 88% 20% 82% 28%;
+  width: clamp(0.7rem, 1.5vw, 1.15rem);
+  height: clamp(1.15rem, 2.4vw, 1.85rem);
+  animation: gate-petal-fall 8.4s linear infinite;
+  position: absolute;
+  top: -10%;
+  left: 8%;
+  box-shadow: inset 0.18rem 0.12rem 0.35rem #fff5;
+}
+.gate-petal-rain i:nth-child(2) {
+  left: 21%;
+  animation-delay: -5.2s;
+  animation-duration: 10.5s;
+}
+.gate-petal-rain i:nth-child(3) {
+  left: 34%;
+  animation-delay: -1.8s;
+  animation-duration: 7.7s;
+}
+.gate-petal-rain i:nth-child(4) {
+  left: 47%;
+  animation-delay: -6.8s;
+  animation-duration: 11.2s;
+}
+.gate-petal-rain i:nth-child(5) {
+  left: 60%;
+  animation-delay: -3.1s;
+  animation-duration: 9.1s;
+}
+.gate-petal-rain i:nth-child(6) {
+  left: 72%;
+  animation-delay: -7.6s;
+  animation-duration: 12s;
+}
+.gate-petal-rain i:nth-child(7) {
+  left: 84%;
+  animation-delay: -4.2s;
+  animation-duration: 8.8s;
+}
+.gate-petal-rain i:nth-child(8) {
+  left: 94%;
+  animation-delay: -0.7s;
+  animation-duration: 10.8s;
 }
 .petal-gate-close {
   z-index: 4;
@@ -1044,7 +1753,8 @@ img {
   aspect-ratio: 1;
   color: inherit;
   cursor: pointer;
-  background: radial-gradient(circle at 48% 45%, #242424 0 8%, transparent 8.5%),
+  background:
+    radial-gradient(circle at 48% 45%, #242424 0 8%, transparent 8.5%),
     radial-gradient(
       circle at 50% 50%,
       #171717 0 34%,
@@ -1130,6 +1840,25 @@ img {
   left: 50%;
   transform: translate(-50%, -50%) rotate(-7deg);
   filter: drop-shadow(0 1rem 1.8rem #000);
+}
+.gate-secret-cover {
+  opacity: 0;
+  pointer-events: none;
+  object-fit: cover;
+  border: 1px solid #ffffff4f;
+  border-radius: 0.75rem;
+  width: 45%;
+  aspect-ratio: 1;
+  transition:
+    opacity 0.48s ease 0.34s,
+    transform 0.9s cubic-bezier(0.18, 0.78, 0.22, 1) 0.18s;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.28) rotate(-16deg);
+  box-shadow:
+    0 1.4rem 4rem #000,
+    0 0 0 0.65rem #ffffff08;
 }
 .gate-flower i {
   transform-origin: 50% 100%;
@@ -1222,13 +1951,23 @@ img {
   display: inline-block;
 }
 .petal-gate.bloomed .pavement-door {
-  opacity: 0;
-  filter: blur(10px);
-  transform: scale(1.7) rotate(10deg);
+  background-color: #050505;
+  filter: none;
+  transform: scale(1.11) rotate(2deg);
 }
 .petal-gate.bloomed .gate-flower {
-  transform: translate(-50%, -50%) scale(4.5) rotate(84deg);
-  filter: drop-shadow(0 0 3rem #fff9);
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(2.8) rotate(84deg);
+  filter: drop-shadow(0 0 3rem #fff9) blur(4px);
+}
+.petal-gate.bloomed .gate-ring,
+.petal-gate.bloomed .gate-crack {
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+.petal-gate.bloomed .gate-secret-cover {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1) rotate(-4deg);
 }
 .petal-gate.bloomed .petal-gate-copy {
   opacity: 0;
@@ -1244,6 +1983,22 @@ img {
   50% {
     opacity: 0.52;
     transform: scale(1.035);
+  }
+}
+@keyframes gate-petal-fall {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -10vh, 0) rotate(0);
+  }
+  12% {
+    opacity: 0.42;
+  }
+  82% {
+    opacity: 0.28;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(8vw, 120vh, 0) rotate(520deg);
   }
 }
 .journal-layer {
@@ -1273,7 +2028,8 @@ img {
 .album-journal {
   color: var(--era-ink);
   border: 1px solid color-mix(in srgb, var(--era-ink) 20%, transparent);
-  background: radial-gradient(
+  background:
+    radial-gradient(
       circle at 12% 30%,
       color-mix(in srgb, var(--era-soft) 35%, transparent),
       transparent 28rem
@@ -1357,7 +2113,8 @@ img {
   display: grid;
 }
 .album-page {
-  background: linear-gradient(135deg, #ffffff14, transparent),
+  background:
+    linear-gradient(135deg, #ffffff14, transparent),
     color-mix(in srgb, var(--era-mid) 66%, transparent);
   border-radius: 1.1rem;
   min-height: 0;
@@ -1489,7 +2246,8 @@ img {
 }
 .song-row-sticker {
   border: 1px solid color-mix(in srgb, var(--era-accent) 30%, transparent);
-  background: radial-gradient(
+  background:
+    radial-gradient(
       circle,
       color-mix(in srgb, var(--era-accent) 30%, transparent),
       transparent 68%
@@ -1539,7 +2297,8 @@ img {
   box-shadow: 0 1rem 3rem #00000042;
 }
 .sticker-stage {
-  background: radial-gradient(
+  background:
+    radial-gradient(
       circle at 50% 46%,
       color-mix(in srgb, var(--era-accent) 32%, transparent),
       transparent 48%
@@ -1558,7 +2317,8 @@ img {
   content: "";
   opacity: 0.12;
   background-color: #0000;
-  background-image: linear-gradient(90deg, #fff 1px, #0000 1px),
+  background-image:
+    linear-gradient(90deg, #fff 1px, #0000 1px),
     linear-gradient(#fff 1px, #0000 1px);
   background-position:
     0 0,
@@ -1676,6 +2436,98 @@ img {
   margin: 1.2rem 0 0;
   font-size: clamp(0.86rem, 1.1vw, 1rem);
   line-height: 1.62;
+}
+.petal-meaning {
+  gap: 0.72rem;
+  margin: 1.05rem 0 1.15rem;
+  display: grid;
+}
+.petal-meaning section {
+  background: #fff9;
+  border: 1px solid color-mix(in srgb, var(--era-mid) 16%, transparent);
+  border-radius: 1rem;
+  padding: 0.9rem 1rem 1rem;
+  box-shadow: 0 0.6rem 1.8rem #3c17170a;
+}
+.petal-meaning .repair-block {
+  background: color-mix(in srgb, var(--era-accent) 8%, #fff 92%);
+  border-left: 3px solid var(--era-accent);
+}
+.petal-meaning section small {
+  letter-spacing: 0.09em;
+  color: var(--era-mid);
+  margin: 0;
+  font-size: 0.54rem;
+}
+.petal-meaning section p {
+  margin: 0.38rem 0 0;
+  font-size: clamp(0.82rem, 1vw, 0.94rem);
+  line-height: 1.62;
+}
+.song-play-action {
+  color: #f8f5ef;
+  text-align: left;
+  cursor: pointer;
+  background: linear-gradient(135deg, #161313, #322324);
+  border: 1px solid #ffffff30;
+  border-radius: 1.05rem;
+  align-items: center;
+  gap: 0.8rem;
+  width: 100%;
+  margin-top: 0.85rem;
+  padding: 0.72rem 0.85rem;
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease,
+    border-color 0.22s ease;
+  display: flex;
+  box-shadow: 0 0.8rem 2rem #30191924;
+}
+.song-play-action:hover {
+  border-color: color-mix(in srgb, var(--era-accent) 70%, #fff 30%);
+  transform: translateY(-2px);
+  box-shadow: 0 1rem 2.4rem #30191933;
+}
+.song-play-action > i {
+  background: var(--era-accent);
+  color: var(--era-deep);
+  border-radius: 50%;
+  flex: none;
+  place-items: center;
+  width: 2.35rem;
+  height: 2.35rem;
+  font-size: 0.82rem;
+  font-style: normal;
+  display: grid;
+  box-shadow: 0 0 0 0.3rem #ffffff10;
+}
+.song-play-action > span {
+  min-width: 0;
+  display: block;
+}
+.song-play-action strong {
+  letter-spacing: -0.01em;
+  font-family: var(--serif);
+  font-size: 0.82rem;
+  font-weight: 600;
+  display: block;
+}
+.song-play-action small {
+  color: #d8d1c9;
+  margin: 0.18rem 0 0;
+  font-size: 0.49rem;
+  line-height: 1.3;
+}
+.song-play-action.needs-tap > i {
+  animation: song-play-pulse 1.7s ease-in-out infinite;
+}
+@keyframes song-play-pulse {
+  50% {
+    transform: scale(1.08);
+    box-shadow:
+      0 0 0 0.3rem #ffffff10,
+      0 0 0 0.75rem color-mix(in srgb, var(--era-accent) 18%, transparent);
+  }
 }
 .song-note blockquote {
   color: var(--era-mid);
@@ -2173,6 +3025,89 @@ img {
   }
   .petal-gate-copy small {
     margin-top: 1.25rem;
+  }
+}
+@media (width<=900px) {
+  .solar-teaser {
+    width: 6.6rem;
+    top: 5.1rem;
+    right: 0.65rem;
+  }
+  .solar-memory {
+    display: block;
+    padding: 4.5rem 0.8rem 7.5rem;
+    overflow-y: auto;
+  }
+  .solar-heading {
+    text-align: center;
+    margin: 0 auto;
+    padding-inline: 0.5rem;
+  }
+  .solar-heading h2 {
+    font-size: clamp(2.7rem, 12vw, 4.6rem);
+  }
+  .solar-heading > span {
+    max-width: 29rem;
+    margin-inline: auto;
+  }
+  .solar-orbit-stage {
+    width: min(94vw, 34rem);
+    margin: 2.1rem auto 2.8rem;
+  }
+  .solar-orbit-track {
+    --orbit-radius: min(37vw, 12.7rem);
+  }
+  .solar-orbit-album {
+    width: clamp(3.15rem, 13vw, 4.6rem);
+  }
+  .solar-orbit-album small {
+    max-width: 5.4rem;
+    text-overflow: ellipsis;
+    overflow: hidden;
+  }
+  .ali-sun-core {
+    width: min(34vw, 11.2rem);
+  }
+  .solar-era-card {
+    max-width: 34rem;
+    margin: 0 auto;
+  }
+  .solar-era-card h3 {
+    font-size: clamp(2.4rem, 11vw, 4rem);
+  }
+  .solar-timed-note {
+    max-height: 43svh;
+    min-height: 0;
+    padding: 1rem;
+    position: fixed;
+    right: 0.75rem;
+    bottom: 6rem;
+    left: 0.75rem;
+    overflow-y: auto;
+  }
+  .solar-timed-note:not(.visible) {
+    pointer-events: none;
+    visibility: hidden;
+  }
+  .solar-written-note {
+    min-height: 2.5rem;
+  }
+  .solar-play-control {
+    width: calc(100% - 1.5rem);
+    min-width: 0;
+    padding-right: 0.65rem;
+    right: 0.75rem;
+    bottom: max(0.75rem, env(safe-area-inset-bottom));
+    left: 0.75rem;
+  }
+  .solar-play-control > span {
+    min-width: 0;
+  }
+  .solar-play-control strong,
+  .solar-play-control small {
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
   }
 }
 @media (prefers-reduced-motion: reduce) {
