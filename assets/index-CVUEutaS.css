@@ -3120,3 +3120,248 @@ img {
     animation-iteration-count: 1 !important;
   }
 }
+
+/* Ajustes para la versión de GitHub Pages: recuerdos, sol y letra sincronizada. */
+.solar-local-audio {
+  display: none;
+}
+
+.solar-teaser {
+  right: auto;
+  left: clamp(1.4rem, 7vw, 7rem);
+}
+
+.record-player:after {
+  content: "archivo de recuerdos";
+  z-index: -1;
+  color: color-mix(in srgb, var(--era-accent) 74%, white);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  opacity: 0.58;
+  border: 1px solid color-mix(in srgb, var(--era-accent) 26%, transparent);
+  border-radius: 50%;
+  place-items: end center;
+  padding-bottom: 3.4%;
+  font-size: clamp(0.38rem, 0.58vw, 0.52rem);
+  display: grid;
+  position: absolute;
+  inset: 0;
+  box-shadow:
+    0 0 4rem color-mix(in srgb, var(--era-accent) 22%, transparent),
+    inset 0 0 4rem color-mix(in srgb, var(--era-accent) 9%, transparent);
+}
+
+.era-photo {
+  border: 1px solid #fff9;
+  padding-bottom: 2.45rem;
+  transition:
+    filter 0.45s ease,
+    box-shadow 0.45s ease;
+  box-shadow:
+    0 1.4rem 3.5rem #0000005c,
+    0 0 0 0.34rem #ffffff10;
+}
+
+.era-photo:before {
+  content: "";
+  z-index: 2;
+  background: #efe3cfb8;
+  width: 2.8rem;
+  height: 0.72rem;
+  position: absolute;
+  top: -0.35rem;
+  left: 50%;
+  transform: translateX(-50%) rotate(-2deg);
+  box-shadow: 0 0.2rem 0.45rem #0002;
+}
+
+.era-photo img {
+  filter: saturate(0.92) contrast(1.05);
+}
+
+.era-photo figcaption {
+  white-space: normal;
+  bottom: 0.46rem;
+  overflow: visible;
+}
+
+.era-photo figcaption small,
+.era-photo figcaption span {
+  display: block;
+}
+
+.era-photo figcaption small {
+  color: color-mix(in srgb, var(--era-mid) 76%, #2a2021);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-family: var(--sans);
+  font-size: 0.4rem;
+}
+
+.era-photo figcaption span {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin-top: 0.18rem;
+  font-size: 0.57rem;
+  overflow: hidden;
+}
+
+.era-rail {
+  gap: 0.34rem;
+  border-radius: 1.15rem;
+  padding: 0.42rem;
+  box-shadow:
+    0 1rem 2.5rem #0004,
+    inset 0 1px #ffffff18;
+}
+
+.era-rail button {
+  border-radius: 0.78rem;
+  height: 2.5rem;
+}
+
+.era-rail button:hover,
+.era-rail button.active {
+  width: 8.6rem;
+}
+
+.era-rail img {
+  border-radius: 0.58rem;
+  width: 2.05rem;
+  height: 2.05rem;
+  box-shadow: 0 0.45rem 1rem #0006;
+}
+
+.era-rail span {
+  flex-direction: column;
+  align-items: flex-start;
+  display: flex;
+}
+
+.era-rail span strong,
+.era-rail span small {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 5.3rem;
+  overflow: hidden;
+}
+
+.era-rail span strong {
+  font-family: var(--serif);
+  font-size: 0.6rem;
+  font-weight: 400;
+}
+
+.era-rail span small {
+  opacity: 0.55;
+  margin-top: 0.06rem;
+  font-size: 0.42rem;
+}
+
+.solar-memory.lyric-moment .solar-era-card {
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(-1rem);
+}
+
+.solar-era-card {
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s ease;
+}
+
+.solar-timed-note {
+  min-height: 18rem;
+  max-height: min(59vh, 38rem);
+  overflow-y: auto;
+}
+
+.solar-karaoke {
+  place-items: center;
+  min-height: 4.5rem;
+  margin-top: 0.7rem;
+  display: grid;
+}
+
+.solar-karaoke span {
+  display: none;
+}
+
+.solar-karaoke span.active {
+  color: #811d24;
+  text-align: center;
+  text-wrap: balance;
+  font-family: var(--serif);
+  font-size: clamp(1.45rem, 2.65vw, 2.65rem);
+  font-style: italic;
+  line-height: 1.03;
+  animation: 0.48s cubic-bezier(0.18, 0.82, 0.2, 1) both solar-lyric-enter;
+  display: block;
+}
+
+.solar-answer-label {
+  letter-spacing: 0.08em;
+  text-transform: lowercase;
+  opacity: 0.68;
+  border-top: 1px solid #8b44462b;
+  padding-top: 0.65rem;
+  display: block;
+}
+
+@keyframes solar-lyric-enter {
+  0% {
+    opacity: 0;
+    filter: blur(5px);
+    transform: translateY(0.65rem) scale(0.98);
+  }
+}
+
+@media (width<=900px) {
+  .solar-teaser {
+    right: auto;
+    left: 0.65rem;
+  }
+
+  .solar-timed-note {
+    max-height: 50svh;
+    min-height: 0;
+  }
+
+  .solar-karaoke {
+    min-height: 3.7rem;
+  }
+
+  .solar-karaoke span.active {
+    font-size: clamp(1.25rem, 6vw, 1.85rem);
+  }
+}
+
+@media (width<=540px) {
+  .era-photo {
+    padding-bottom: 2rem;
+  }
+
+  .era-photo figcaption small {
+    display: none;
+  }
+
+  .era-rail {
+    border-radius: 0.85rem;
+  }
+
+  .era-rail button,
+  .era-rail button:hover,
+  .era-rail button.active {
+    width: 1.85rem;
+    height: 1.85rem;
+  }
+
+  .era-rail img {
+    width: 1.55rem;
+    height: 1.55rem;
+  }
+
+  .era-rail span {
+    display: none;
+  }
+}

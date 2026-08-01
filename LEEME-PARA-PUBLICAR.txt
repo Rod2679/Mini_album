@@ -21,9 +21,10 @@ https://rod2679.github.io/Ali_album/
 
 MÚSICA
 
-La página necesita conexión a internet porque usa el reproductor oficial de
-Spotify. Ali debe tocar "entrar y escuchar" una vez. Después, al cambiar de
-álbum o elegir una canción, la página intentará reproducirla automáticamente.
+Las canciones de los álbumes siguen usando el reproductor oficial de Spotify,
+por lo que esa parte necesita conexión a internet. Ali debe tocar "entrar y
+escuchar" una vez. Después, al cambiar de álbum o elegir una canción, la página
+intentará reproducirla automáticamente.
 
 El reproductor de Spotify se ve en la esquina inferior. Los 12 enlaces de
 petal fueron revisados uno por uno y apuntan a su canción correcta. La página
@@ -54,18 +55,23 @@ preparada tanto para computadora como para celular.
 EL SOL SECRETO DESPUÉS DE PETAL
 
 Cuando cierres la playlist de petal regresarás al inicio y aparecerá solamente
-un sol luminoso. La foto de Ali todavía no se muestra. Al tocar ese sol se abre
-una escena nueva y comienza intro (end of the world).
+un sol luminoso en el lado izquierdo, separado del acceso de petal para que los
+dos botones sigan siendo visibles. La foto de Ali todavía no se muestra. Al
+tocar ese sol se abre una escena nueva y comienza intro (end of the world).
 
 Dentro de la escena Ali aparece como el sol central. Los ocho álbumes giran a
 su alrededor y, cuando uno llega a la parte superior, cambian el color del
 fondo, el texto breve y las canciones visibles.
 
-La nota especial está conectada al tiempo real del reproductor: empieza a
-escribirse alrededor del segundo 50, cinco segundos antes de la parte favorita,
-y termina cerca del segundo 89 con la respuesta para Ali. Si el navegador no
-inicia la música, toca el botón inferior "toca para activar su canción
-favorita"; al reiniciarla también se reinicia la nota.
+Esta escena ya no depende de Spotify: usa el MP3 incluido en la carpeta music,
+así que la canción se escucha completa. Del segundo 0:54 al 1:30 aparece la
+letra en inglés, línea por línea y sincronizada con la voz, junto con la nota y
+la respuesta para Ali. Si el navegador no inicia la música, toca el botón
+inferior "toca para escuchar la canción completa"; al reiniciarla también se
+reinicia la nota.
+
+IMPORTANTE: sube también la carpeta music completa. Si falta el MP3, la escena
+del sol abrirá, pero no podrá reproducir ni sincronizar la canción.
 
 IMÁGENES
 

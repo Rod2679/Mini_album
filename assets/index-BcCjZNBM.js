@@ -12867,52 +12867,52 @@ Error generating stack: ` +
   ],
   petalMeanings = [
     {
-      feeling: `Se siente como besar a alguien mientras una parte de ti teme que pueda ser la última vez, todavía hay deseo y cariño pero también una despedida escondida entre los dos`,
-      repair: `Si alguna vez llegamos a sentirnos así no quiero que esperemos hasta el último instante, quiero que podamos decir tengo miedo de perderte, escucharnos sin orgullo y buscar juntos qué parte de nosotros necesita volver a sentirse cerca`,
+      feeling: `Habla de buscar una conexión que devuelva las ganas de sentirse viva cuando el mundo parece roto. El beso no es tranquilo: lleva urgencia, vulnerabilidad y la intensidad de una última oportunidad antes de que todo cambie.`,
+      repair: `Si alguna vez el mundo nos pesa, quiero que podamos encontrarnos sin fingir que todo está bien, decir lo que necesitamos y recordar que el cariño también puede ser un refugio sin convertirse en una forma de escapar.`,
     },
     {
-      feeling: `Habla de la culpa de haber permitido que alguien se enamore de una versión idealizada, como si la persona real quedara escondida detrás de lo que el otro imaginó y ahora ninguno supiera cómo cumplir esa expectativa`,
-      repair: `Yo no quiero amar una idea de ti, quiero conocerte incluso cuando cambies o cuando no seas como imaginaba y también quiero dejarte conocerme sin aparentar, así podremos querernos por quienes somos y no por una versión imposible`,
+      feeling: `Parece una ruptura, pero también habla del cansancio de vivir frente a personas que aman una versión pública e idealizada de ella y después se decepcionan cuando no cumple sus expectativas. Es una canción sobre fama, proyecciones y límites.`,
+      repair: `Yo no quiero amar una idea perfecta de ti. Quiero conocerte cuando cambies, cuando dudes y cuando seas distinta a lo que imaginaba; también quiero dejarte conocerme sin apariencias para que lo nuestro pertenezca a quienes somos de verdad.`,
     },
     {
-      feeling: `Es una parte sensible intentando crecer en un lugar frío, una persona cansada de que otros conviertan su dolor en una historia que ya no le pertenece y que por fin recupera el derecho de decir esta soy yo`,
-      repair: `Entre nosotros quiero que ninguna herida se vuelva un arma durante una discusión, podemos cuidarnos dando espacio, preguntando antes de asumir y recordando que amar también es proteger la identidad del otro sin intentar moldearla`,
+      feeling: `El pétalo que crece entre el pavimento representa algo delicado que sigue vivo en un lugar frío. La canción habla de resiliencia, de soltar voces negativas y de no esperar que alguien llegue a rescatarte; la música es refugio, aunque también exponga las heridas.`,
+      repair: `Quiero que podamos crecer sin intentar salvarnos ni cambiarnos por la fuerza. Acompañarnos, respetar la identidad del otro y convertir las grietas en un lugar donde algo nuevo pueda nacer.`,
     },
     {
-      feeling: `Habla de querer quedarse después de haber sentido desconfianza, no desde la dependencia sino desde el deseo de comprobar que el vínculo todavía puede convertirse en un lugar seguro`,
-      repair: `Si la confianza se rompe no bastaría con decir quédate, tendríamos que hablar con verdad, cumplir los acuerdos pequeños y tener paciencia con el miedo del otro hasta que nuestras acciones vuelvan a sentirse más fuertes que las dudas`,
+      feeling: `Muestra el miedo de confiar otra vez después de haber sido lastimada. Una relación tranquila parece tan importante que también asusta: quiere quedarse, bajar la guardia y saber que esta vez podrá sentirse emocionalmente segura.`,
+      repair: `La seguridad no se promete una sola vez; se construye con verdad, constancia y acuerdos pequeños. Si alguna duda aparece, quiero que nuestras acciones tengan paciencia suficiente para volver a darle calma al otro.`,
     },
     {
-      feeling: `Tiene la frialdad de quien ya se cansó de repetir la misma pelea y decide soltar una dinámica que solo deja desgaste, no busca venganza ni una despedida dramática sino recuperar tranquilidad`,
-      repair: `Antes de llegar a ese cansancio quiero que sepamos detener una discusión, reconocer cuándo lastimamos y regresar a hablar sin competir por tener la razón, porque mejorar no es olvidar lo ocurrido sino demostrar que no queremos repetirlo`,
+      feeling: `Es el momento de apartarse de relaciones dañinas, obsesiones y dinámicas que ya no pueden dar el cariño que se buscaba. Todavía existe enojo, pero elegir la paz importa más que seguir inventando razones para quedarse.`,
+      repair: `Antes de llegar a ese cansancio quiero que sepamos detenernos, reconocer cuando algo hace daño y corregirlo. Y si una dinámica deja de ser sana, cuidarnos también significa saber poner límites.`,
     },
     {
-      feeling: `Es dejar que los sentimientos ocupen todo el espacio, deseo, seguridad, intensidad y esa parte de uno que suele parecer demasiado pero que también merece existir sin vergüenza`,
-      repair: `Contigo no quiero apagar lo que sentimos, quiero que aprendamos a expresarlo sin gritarnos ni herirnos y que podamos decir necesito cariño o necesito un momento sin convertir nuestras emociones en una carga para el otro`,
+      feeling: `Juega con el deseo, el control y la seguridad de saber el efecto que causa en otra persona. También deja una pregunta incómoda: si alguien siente mucho más que el otro, la estabilidad no sustituye a la honestidad emocional.`,
+      repair: `No quiero que ninguno tenga que adivinar cuánto siente el otro. Podemos hablar con claridad, disfrutar la intensidad sin usarla como poder y ser honestos si nuestros sentimientos alguna vez no están en el mismo lugar.`,
     },
     {
-      feeling: `Aunque comienza con una energía provocadora en realidad habla de cansarse de representar la fantasía que otra persona espera, poner un límite y recuperar el control sobre lo que una quiere ser y dar`,
-      repair: `Para seguir queriéndonos de una forma bonita necesitamos respetar cada no, preguntar en vez de presionar y recordar que la intimidad solo puede sentirse especial cuando ambos estamos cómodos, seguros y verdaderamente presentes`,
+      feeling: `Imagina escapar con alguien lejos de los titulares y del juicio público, pero al mismo tiempo rechaza convertirse en la fantasía que otros esperan. Entre pedir que se quede y pedir que la deje ir aparece el conflicto entre necesitar conexión y recuperar libertad.`,
+      repair: `Quiero que podamos acompañarnos sin convertirnos en un personaje para el otro. Respetar cada límite, dar espacio y recordar que estar cerca debe hacernos sentir más libres para ser nosotros mismos.`,
     },
     {
-      feeling: `Es la sensación de notar señales que no queremos aceptar, un día hay cercanía y al siguiente silencio, esa inconsistencia hace que la mente busque explicaciones y que el corazón empiece a desconfiar`,
-      repair: `Si alguno comienza a sentirse confundido quiero que pueda preguntarlo sin miedo, podemos ser más constantes, avisar cuando necesitemos espacio y no obligarnos a adivinar si todavía nos importamos`,
+      feeling: `Reconoce una relación inconsistente: un día hay cercanía y al siguiente la otra persona desaparece. Después de ignorar las señales varias veces, entiende que no merece seguir aceptando esa incertidumbre.`,
+      repair: `Si alguno comienza a sentirse confundido, quiero que pueda preguntarlo sin miedo. Podemos ser constantes, avisar cuando necesitemos espacio y no obligarnos a adivinar si todavía nos importamos.`,
     },
     {
-      feeling: `Suena segura y seductora pero debajo existe una necesidad de atención que puede convertirse en competencia, celos o una lucha por sentir quién tiene más poder dentro del vínculo`,
-      repair: `No quiero que tengamos que provocar inseguridad para sentirnos elegidos, podemos hablar de los celos sin burlarnos, dar tranquilidad sin perder nuestra libertad y demostrar cariño sin convertirlo en una prueba`,
+      feeling: `Es una respuesta desafiante para quienes aseguran que no la soportan pero nunca dejan de mirarla. Mezcla prensa, consumo, dinero y seducción: cada crítica termina dándole atención mientras ella afirma que nadie puede hacerlo como ella.`,
+      repair: `Para nosotros me deja una idea sencilla: no necesito competir ni provocar inseguridad para sentirme elegido. Prefiero admirarte de frente, hablar de lo que siento y celebrar aquello que te hace irrepetible.`,
     },
     {
-      feeling: `Juega con la fantasía de ser imposible de olvidar, el ego aparece como una armadura después de haber sido herida y la memoria del otro se convierte en una forma de conservar el control`,
-      repair: `Si alguna vez el orgullo intenta protegernos prefiero que podamos decir me dolió antes de alejarnos o castigarnos, pedir perdón no nos hace débiles y soltar el control puede ayudarnos a volver a elegirnos con libertad`,
+      feeling: `Es ego, autoestima y seducción sin pedir disculpas. Se presenta como alguien tan intensa e irrepetible que puede borrar el recuerdo de amores anteriores y, después, convertirse ella misma en alguien imposible de superar.`,
+      repair: `Me gusta la seguridad de saber lo que uno vale, pero no quiero usarla para controlar al otro. Prefiero que la confianza nos permita elegirnos con libertad y decir cuando algo nos duele sin escondernos detrás del orgullo.`,
     },
     {
-      feeling: `Es esa emoción traviesa de volver a sentir mariposas aun sabiendo que podría ser una mala idea, una chispa que devuelve ligereza pero que también puede hacernos olvidar por qué algo dolió antes`,
-      repair: `Podemos disfrutar la emoción sin correr a ciegas, hablar de lo que esperamos, respetar nuestros límites y comprobar que esta vez estamos construyendo algo diferente en lugar de repetir lo mismo con un nombre más bonito`,
+      feeling: `Cuenta el instante en que alguien que llevaba tiempo cerca empieza a verse de otra manera. La atracción aparece de golpe, devuelve una emoción casi adolescente y abre la posibilidad de una amistad que se transforma o un amor que recibe otra oportunidad.`,
+      repair: `Podemos disfrutar las mariposas sin correr a ciegas: hablar de lo que esperamos, respetar nuestros límites y comprobar que una nueva oportunidad realmente está construyendo algo distinto.`,
     },
     {
-      feeling: `Elegirse a una misma trae libertad pero también puede dejar un silencio extraño, la canción acepta que estar sola a veces se siente como paz y otras veces como no saber todavía dónde perteneces`,
-      repair: `Si alguno necesita encontrarse de nuevo quiero que podamos darle espacio sin tomarlo como rechazo, seguir presentes sin invadir y entender que amarnos también significa permitir que cada uno conserve un lugar propio al que pueda volver`,
+      feeling: `Cierra el álbum aceptando que no todas las historias prometen un final perfecto. En vez de dejar que el miedo arruine el presente, elige quedarse: ahora mismo no existe otro lugar ni otra persona con quien preferiría estar.`,
+      repair: `No necesito prometer un futuro perfecto para cuidar lo que tenemos hoy. Quiero respirar contigo, disfrutar los momentos pequeños y hacer que quedarnos sea una elección tranquila, no una obligación.`,
     },
   ],
   archiveAlbums = f.slice(0, -1),
@@ -12942,7 +12942,21 @@ Error generating stack: ` +
     `una pregunta pequeña frente a un amor enorme`,
     `algo vivo creciendo donde parecía imposible`,
   ],
-  solarNoteText = `Ali, si algún día la luz de afuera se apagara yo seguiría reconociendo la tuya, no porque tengas que ser perfecta ni brillar todo el tiempo sino porque incluso en tus días más callados sigues siendo tú, la persona que quiero mirar con calma, escuchar de verdad y volver a elegir`,
+  solarNoteText = `Ali, si algún día la luz de afuera se apagara yo seguiría reconociendo la tuya, no porque tengas que ser perfecta ni brillar todo el tiempo sino porque incluso en tus días más callados sigues siendo tú, la persona que quiero mirar con calma, escuchar de verdad y volver a elegir.`,
+  solarLyrics = [
+    { start: 54, end: 58.5, text: `If the sun refused to shine` },
+    { start: 58.5, end: 63, text: `Baby, would I still be your lover?` },
+    { start: 63, end: 66.8, text: `Would you want me there?` },
+    { start: 66.8, end: 71.8, text: `If the moon went dark tonight` },
+    { start: 71.8, end: 76.2, text: `And if it all ended tomorrow` },
+    {
+      start: 76.2,
+      end: 83.6,
+      text: `Would I be the one on your mind, your mind, your mind?`,
+    },
+    { start: 83.6, end: 87.2, text: `And if it all ended tomorrow` },
+    { start: 87.2, end: 90.5, text: `Would you be the one on mine?` },
+  ],
   p = [
     `Esta canción me hace pensar en`,
     `Aquí escucho la forma de`,
@@ -13185,6 +13199,7 @@ function te() {
     ae = (0, l.useRef)(0),
     petalReturnAlbum = (0, l.useRef)(6),
     solarActiveRef = (0, l.useRef)(!1),
+    solarAudioRef = (0, l.useRef)(null),
     T = f[e],
     oe = T.tracks[n],
     se = v[T.id],
@@ -13192,10 +13207,13 @@ function te() {
     le = S(T, n),
     E = T.id !== `petal` && (T.seed + n) % 4 == 0,
     D = (0, l.useMemo)(() => h(T, n), [T, n]),
-    solarMoment = introPosition >= 50,
-    activeSolarAlbum = solarMoment ? 6 : solarAlbum,
+    solarMoment = introPosition >= 54 && introPosition <= 90.5,
+    activeSolarAlbum = introPosition >= 54 ? 6 : solarAlbum,
     solarEra = f[activeSolarAlbum],
-    solarNoteProgress = Math.max(0, Math.min(1, (introPosition - 50) / 39)),
+    solarNoteProgress = Math.max(0, Math.min(1, (introPosition - 54) / 36.5)),
+    solarActiveLyric = solarLyrics.findIndex(
+      (e) => introPosition >= e.start && introPosition < e.end,
+    ),
     solarTypedNote = solarNoteText.slice(
       0,
       Math.ceil(solarNoteText.length * solarNoteProgress),
@@ -13234,7 +13252,7 @@ function te() {
                   (u(!1), setNeedsTap(!1), g(`sonando para Ali`));
                 }),
                 e.addListener(`playback_update`, (e) => {
-                  if (solarActiveRef.current) {
+                  if (solarActiveRef.current && !solarAudioRef.current) {
                     let t = Number(e.data?.position || 0);
                     setIntroPosition(t / 1000);
                   }
@@ -13385,7 +13403,6 @@ function te() {
         window.setTimeout(() => re.current?.resume(), 460));
     },
     playSolarIntro = () => {
-      let a = f[6].tracks[0];
       ((solarActiveRef.current = !0),
         setIntroPosition(0),
         setNeedsTap(!0),
@@ -13393,15 +13410,23 @@ function te() {
         r(0),
         x(f[6]),
         g(`preparando la canción favorita de Ali`));
-      if (!re.current) {
-        w.current = { album: 6, track: 0 };
+      re.current?.pause();
+      let a = solarAudioRef.current;
+      if (!a) {
+        g(`toca para activar la canción favorita de Ali`);
         return;
       }
-      (re.current.loadEntity(`https://open.spotify.com/track/${a.spotifyId}`),
-        re.current.play(),
-        window.setTimeout(() => re.current?.resume(), 180),
-        window.setTimeout(() => re.current?.resume(), 620),
-        window.setTimeout(() => re.current?.resume(), 1100));
+      a.currentTime = 0;
+      let e = a.play();
+      e &&
+        typeof e.then == `function` &&
+        e
+          .then(() => {
+            (setNeedsTap(!1), u(!1), g(`sonando para Ali`));
+          })
+          .catch(() => {
+            (setNeedsTap(!0), u(!0), g(`toca para activar la canción`));
+          });
     },
     openSolarScene = () => {
       (setSolarAvailable(!1),
@@ -13410,6 +13435,8 @@ function te() {
         playSolarIntro());
     },
     closeSolarScene = () => {
+      let e = solarAudioRef.current;
+      e && (e.pause(), (e.currentTime = 0));
       (setSolarOpen(!1),
         setSolarAvailable(!1),
         setIntroPosition(0),
@@ -13521,7 +13548,14 @@ function te() {
                           src: e,
                           alt: `Ariana Grande durante la era ${T.title}`,
                         }),
-                        (0, _.jsx)(`figcaption`, { children: se.captions[t] }),
+                        (0, _.jsxs)(`figcaption`, {
+                          children: [
+                            (0, _.jsxs)(`small`, {
+                              children: [`recuerdo de concierto · `, T.year],
+                            }),
+                            (0, _.jsx)(`span`, { children: se.captions[t] }),
+                          ],
+                        }),
                       ],
                     },
                     e,
@@ -13612,7 +13646,12 @@ function te() {
                   "aria-current": n === e,
                   children: [
                     (0, _.jsx)(`img`, { src: t.cover, alt: `` }),
-                    (0, _.jsx)(`span`, { children: t.title }),
+                    (0, _.jsxs)(`span`, {
+                      children: [
+                        (0, _.jsx)(`strong`, { children: t.title }),
+                        (0, _.jsx)(`small`, { children: t.year }),
+                      ],
+                    }),
                   ],
                 },
                 t.id,
@@ -13775,6 +13814,21 @@ function te() {
         "aria-hidden": !petalGateOpen,
         "aria-label": `Entrada especial al álbum petal`,
         children: [
+          (0, _.jsx)(`audio`, {
+            ref: solarAudioRef,
+            className: `solar-local-audio`,
+            src: `./music/intro-end-of-the-world.mp3`,
+            preload: `auto`,
+            onTimeUpdate: (e) =>
+              setIntroPosition(Number(e.currentTarget.currentTime || 0)),
+            onPlay: () => {
+              (setNeedsTap(!1), u(!1), g(`sonando para Ali`));
+            },
+            onPause: () => u(!0),
+            onEnded: () => {
+              (setIntroPosition(92.52), u(!0), g(`la canción terminó`));
+            },
+          }),
           (0, _.jsx)(`div`, {
             className: `gate-petal-rain`,
             "aria-hidden": `true`,
@@ -13995,13 +14049,33 @@ function te() {
             children: [
               (0, _.jsx)(`small`, {
                 children: solarMoment
-                  ? `esta parte siempre me lleva a ti`
+                  ? `nuestra parte favorita · 0:54 — 1:30`
                   : `la nota aparecerá con nuestra parte favorita`,
               }),
               solarMoment &&
-                (0, _.jsx)(`p`, {
-                  className: `solar-lyric-cue`,
-                  children: `if the sun refused to shine…`,
+                (0, _.jsx)(`div`, {
+                  className: `solar-karaoke`,
+                  "aria-label": `Letra sincronizada en inglés`,
+                  children: solarLyrics.map((e, t) =>
+                    (0, _.jsx)(
+                      `span`,
+                      {
+                        className:
+                          t === solarActiveLyric
+                            ? `active`
+                            : introPosition >= e.end
+                              ? `past`
+                              : `future`,
+                        children: e.text,
+                      },
+                      `solar-lyric-${t}`,
+                    ),
+                  ),
+                }),
+              solarMoment &&
+                (0, _.jsx)(`small`, {
+                  className: `solar-answer-label`,
+                  children: `mi respuesta para ti`,
                 }),
               (0, _.jsx)(`p`, {
                 className: `solar-written-note`,
@@ -14009,7 +14083,7 @@ function te() {
               }),
               solarNoteProgress >= 0.96 &&
                 (0, _.jsx)(`strong`, {
-                  children: `Sí, seguirías siendo mi amada`,
+                  children: `Sí, seguirías siendo mi amor.`,
                 }),
             ],
           }),
@@ -14024,7 +14098,7 @@ function te() {
                 children: [
                   (0, _.jsx)(`strong`, {
                     children: needsTap
-                      ? `toca para activar su canción favorita`
+                      ? `toca para escuchar la canción completa`
                       : `volver a empezar la canción`,
                   }),
                   (0, _.jsx)(`small`, {
