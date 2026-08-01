@@ -10,7 +10,7 @@ comandos.
    el contenido de esta carpeta.
    index.html debe quedar directamente en la raíz, no dentro de otra carpeta.
 4. En GitHub Desktop escribe un resumen, por ejemplo:
-   corregir imágenes de Mugsy
+   actualizar petal y su entrada especial
 5. Presiona "Commit to main" y después "Push origin".
 6. Espera uno o dos minutos mientras GitHub Pages actualiza la página.
 7. Si todavía aparece la versión anterior, presiona Ctrl + F5 o ábrela en una
@@ -29,8 +29,16 @@ El reproductor de Spotify ahora se ve en la esquina inferior. Si el navegador
 evita que el sonido empiece solo, basta con tocar el botón de reproducción
 dentro de ese reproductor. También hay un enlace "abrir Spotify".
 
-Las canciones de petal que todavía no se han publicado aparecen marcadas como
-"próximamente". La canción que ya tiene vista previa sí puede reproducirse.
+Las 12 canciones de petal están activadas. Al seleccionar cualquiera, el
+reproductor carga su pista de Spotify y aparece una interpretación diferente
+de lo que transmite.
+
+ENTRADA ESPECIAL DE PETAL
+
+Desliza hasta petal y toca su portada. Aparecerá una entrada negra y plateada
+con una flor naciendo bajo el concreto. Toca el pétalo central para abrir la
+playlist. La transición está preparada tanto para computadora como para
+celular.
 
 IMÁGENES
 
