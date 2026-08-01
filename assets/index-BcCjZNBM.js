@@ -12817,7 +12817,7 @@ Error generating stack: ` +
       ink: `#f7f4ef`,
       seed: 22,
       representative: 1,
-      loveMeaning: `petal no habla de sanar de forma limpia. Reúne deseo, fama, rabia, límites y contradicciones para mostrar que crecer también puede sentirse feroz. Cada canción rompe un vínculo distinto con lo que ya no sirve.`,
+      loveMeaning: `petal no habla de sanar de forma perfecta, reúne deseo, fama, rabia, límites y contradicciones para mostrar que crecer también puede sentirse feroz; para Ali y para nosotros deja una idea bonita, amar mejor no es evitar cada problema sino aprender a escucharnos, corregir lo que duele y seguir eligiéndonos sin dejar de ser nosotros mismos`,
       invitation: `Doce formas de soltar, resistir y volver a crecer.`,
       tracks: [
         d(`kiss me`, `0lok0VDJn0zRvHLBCITSSw`),
@@ -12836,18 +12836,35 @@ Error generating stack: ` +
     },
   ],
   petalMeanings = [
-    `Un último instante antes de aceptar que algo termina. La canción no promete un amor eterno: pide presencia cuando el adiós ya se siente cerca. El beso funciona como una prueba de vida justo antes de soltar, deseo atravesado por la certeza de que no todo lo intenso está hecho para durar.`,
-    `El peso de convertirse en la idea que otra persona inventó. Expone una relación desigual con la mirada ajena: alguien ama una versión proyectada y ella carga con la culpa de no poder corresponderla. También puede leerse como una conversación con la fama y la obsesión del público.`,
-    `Seguir creciendo sin convertir cada herida en espectáculo. El pétalo contra el pavimento representa algo delicado dentro de un sistema frío. Ariana enfrenta la exigencia de transformar su dolor privado en contenido y recupera el derecho a decidir quién es fuera de lo que otros narran.`,
-    `Quedarse otra vez, pero sin ignorar lo que antes hizo daño. Permanecer no significa aguantarlo todo: es el valor de intentar un vínculo después de aprender a desconfiar, con una condición esencial, sentirse a salvo. La vulnerabilidad aparece como una decisión consciente.`,
-    `Dejar la disfunción atrás sin convertir la despedida en tragedia. La canción reconoce que la obsesión, las dinámicas rotas y ciertas amistades pueden ser reemplazadas por algo más sano. No busca convencer ni vengarse: cierra la puerta y sigue caminando.`,
-    `Ocupar espacio sin disculparse por sentir demasiado. Ariana adopta una figura de femme fatale casi teatral. Hay deseo y seguridad sexual, pero también una actuación consciente del poder: la intensidad deja de ser un defecto y se convierte en presencia.`,
-    `Negarse a seguir interpretando la fantasía que alguien exige. Aunque el título parece prometer seducción, la canción gira hacia la resistencia: ella rechaza obedecer y deja de alimentar la fantasía ajena. Poner un límite se vuelve el punto desde el que puede comenzar otra vez.`,
-    `El cuerpo reconoce el peligro antes de que la mente lo acepte. La cercanía un día y la desaparición al siguiente dejan a la narradora suspendida y pidiendo ser escuchada. Es la alarma breve que revela cuánto cuesta admitir las señales cuando todavía existe apego.`,
-    `Una afirmación sexual que también suena a amenaza. En la superficie es una provocación segura; debajo aparece una relación más oscura con la atención, la prensa y el consumo público. La intimidad se vuelve competencia y pacto, por eso su confianza no se siente completamente libre.`,
-    `La fantasía de ser imposible de olvidar después de irse. La canción disfruta un personaje casi villanesco, alguien que conoce el efecto que provoca y promete quedarse en la memoria. No es una súplica de reconciliación, sino una forma de recuperar control.`,
-    `Volver a sentir mariposas aun sabiendo que puede ser mala idea. Después de tanta tensión llega una descarga juvenil y luminosa. La canción se deja llevar por la emoción de un reencuentro o un enamoramiento que devuelve ligereza, sin resolver todavía el riesgo.`,
-    `Elegirse a una misma no garantiza un final perfecto. Después de romper los vínculos negativos queda silencio, y en ese silencio conviven libertad y vacío. La canción acepta una identidad todavía en movimiento: estar sola puede sentirse como paz y como no saber aún dónde pertenecer.`,
+    `Habla de ese último instante en el que todavía existe cariño aunque el final ya se sienta cerca, un beso que no arregla todo pero recuerda que lo vivido fue real; si alguna vez llegamos a sentir una distancia así, podemos hablar antes de que el silencio decida por nosotros, escucharnos sin orgullo y recordar por qué seguimos eligiéndonos`,
+    `Es el cansancio de sentir que alguien ama una versión imaginada y no a la persona completa, también refleja el peso de la fama y de vivir bajo miradas que inventan historias; para seguir amándonos tendríamos que mirarnos como realmente somos, sin expectativas imposibles y con la libertad de cambiar`,
+    `El pétalo sobre el pavimento es algo sensible intentando crecer dentro de un lugar frío, Ariana deja de convertir su dolor en un espectáculo para otros y vuelve a decidir quién quiere ser; entre nosotros eso significa cuidar la parte delicada del otro, darle espacio y no usar sus heridas en una discusión`,
+    `Quedarse no significa soportarlo todo sino intentar de nuevo después de haber sentido miedo o desconfianza, pero solo funciona cuando ambos pueden sentirse seguros; podemos mejorar hablando con claridad, cumpliendo lo que prometemos y demostrando con acciones que estar juntos también puede dar calma`,
+    `Tiene la energía de cerrar una etapa sin hacer de la despedida otra guerra, reconoce que algunas dinámicas ya no hacen bien y decide seguir adelante; si algo entre nosotros se vuelve dañino podemos cambiarlo sin atacarnos, aceptar nuestros errores y dejar atrás la costumbre de lastimarnos por querer tener la razón`,
+    `Es sentir mucho y dejar de disculparse por ocupar espacio, hay deseo, seguridad y una intensidad que antes podía parecer demasiado; quererse también es no apagar esa fuerza, solo aprender a expresarla con honestidad para que la emoción acerque en lugar de lastimar`,
+    `Habla de negarse a interpretar la fantasía que otra persona exige, pone un límite y deja claro que el deseo nunca debería convertirse en obligación; para seguir amándonos necesitamos respetar cada no, preguntar qué necesita el otro y hacer que la confianza siempre importe más que cualquier impulso`,
+    `Es esa alarma que el cuerpo siente antes de que la mente quiera aceptar que algo anda mal, la cercanía de un día y la ausencia del siguiente crean inseguridad; antes de dejar que crezca la distancia podemos preguntar qué está pasando, ser constantes y no hacer que el otro adivine si todavía nos importa`,
+    `Suena segura y provocadora pero debajo existe una lucha por la atención, el poder y la necesidad de sentirse elegida; cuidar lo nuestro significa no convertir el cariño en competencia, reconocer los celos sin alimentarlos y hacer sentir al otro querido sin tener que probar quién importa más`,
+    `Juega con la idea de ser imposible de olvidar y usa el ego como una manera de recuperar el control después de sentirse herida; para seguir amándonos conviene elegir la presencia en vez del orgullo, pedir perdón cuando haga falta y no usar el miedo a perderse como una forma de sujetar al otro`,
+    `Es volver a sentir mariposas aun sabiendo que podría ser una mala idea, después de tanta tensión aparece algo ligero, impulsivo y emocionante; podemos disfrutar esa chispa sin ignorar nuestros límites, hablar de lo que esperamos y cuidar que la emoción no nos haga repetir lo que ya dolió`,
+    `Elegirse a una misma puede traer libertad y al mismo tiempo una sensación de vacío, la canción acepta que estar sola también es no saber todavía dónde perteneces; si alguno necesita espacio podemos darlo sin tomarlo como rechazo, seguir presentes sin invadir y recordar que amarse también es permitir que cada uno vuelva a encontrarse`,
+  ],
+  archiveAlbums = f.slice(0, -1),
+  petalAlbumIndex = f.length - 1,
+  petalStickerMap = [5, 7, 1, 9, 2, 6, 0, 7, 8, 3, 2, 4],
+  petalStickerCaptions = [
+    `un besito para ese cariño que todavía quiere quedarse`,
+    `Mugsy también se queda pensando cuando no se siente visto de verdad`,
+    `la alegría de seguir creciendo incluso en un lugar difícil`,
+    `dos corazones que deciden cuidarse y volver a confiar`,
+    `esa sonrisa tranquila que aparece cuando por fin dejamos ir una pelea`,
+    `sentirlo todo y cantarlo sin esconderse`,
+    `una energía atrevida que también sabe decir hasta aquí`,
+    `cuando las señales pesan y hace falta preguntar qué está pasando`,
+    `la cercanía puede sentirse bonita cuando no se vuelve una competencia`,
+    `un corazón enorme intentando no esconderse detrás del orgullo`,
+    `la emoción traviesa de volver a sentir mariposas`,
+    `un regalo para recordar que estar a solas también puede ser una forma de cuidarse`,
   ],
   p = [
     `Esta canción me hace pensar en`,
@@ -13053,7 +13070,9 @@ function x(e) {
     t.style.setProperty(`--era-ink`, e.ink);
 }
 function ee(e, t) {
-  return (e.seed * 3 + t * 7) % y.length;
+  return e.id === `petal`
+    ? petalStickerMap[t]
+    : (e.seed * 3 + t * 7) % y.length;
 }
 function S(e, t) {
   return (e.seed + t * 5 + 4) % y.length;
@@ -13082,12 +13101,13 @@ function te() {
     w = (0, l.useRef)(null),
     ie = (0, l.useRef)(null),
     ae = (0, l.useRef)(0),
+    petalReturnAlbum = (0, l.useRef)(6),
     T = f[e],
     oe = T.tracks[n],
     se = v[T.id],
     ce = ee(T, n),
     le = S(T, n),
-    E = (T.seed + n) % 4 == 0,
+    E = T.id !== `petal` && (T.seed + n) % 4 == 0,
     D = (0, l.useMemo)(() => h(T, n), [T, n]);
   (0, l.useEffect)(() => {
     if (
@@ -13167,11 +13187,32 @@ function te() {
           (re.current.play(),
           window.setTimeout(() => re.current?.resume(), 420));
     },
+    restoreFromPetal = () => {
+      let e = petalReturnAlbum.current,
+        n = f[e];
+      t(e), r(n.representative), x(n), u(!0), g(`toca para continuar`);
+      if (i && re.current) {
+        re.current.pause(),
+          re.current.loadEntity(
+            `spotify:track:${n.tracks[n.representative].spotifyId}`,
+          );
+      }
+    },
+    closeJournal = () => {
+      s(!1),
+        T.id === `petal` && window.setTimeout(() => restoreFromPetal(), 260);
+    },
+    closePetalGate = () => {
+      setPetalGateOpen(!1),
+        setPetalBloomed(!1),
+        T.id === `petal` && window.setTimeout(() => restoreFromPetal(), 220);
+    },
     de = (e, n) => {
-      let a = (e + f.length) % f.length,
+      let a = (e + archiveAlbums.length) % archiveAlbums.length,
         o = f[a];
       setPetalGateOpen(!1),
         setPetalBloomed(!1),
+        (petalReturnAlbum.current = a),
         ne(n),
         t(a),
         r(o.representative),
@@ -13183,10 +13224,13 @@ function te() {
     };
   (0, l.useEffect)(() => {
     let e = (e) => {
-      e.key === `Escape` && (s(!1), setPetalGateOpen(!1), setPetalBloomed(!1)),
-        !o &&
-          !petalGateOpen &&
-          (e.key === `ArrowRight` && fe(1), e.key === `ArrowLeft` && fe(-1));
+      if (e.key === `Escape`) {
+        o ? closeJournal() : petalGateOpen && closePetalGate();
+        return;
+      }
+      !o &&
+        !petalGateOpen &&
+        (e.key === `ArrowRight` && fe(1), e.key === `ArrowLeft` && fe(-1));
     };
     return (
       window.addEventListener(`keydown`, e),
@@ -13209,6 +13253,14 @@ function te() {
       }
       s(!0);
     },
+    openPetalFromFalling = () => {
+      let n = f[petalAlbumIndex];
+      (petalReturnAlbum.current = e),
+        ne(`next`),
+        ue(petalAlbumIndex, n.representative, !0),
+        setPetalBloomed(!1),
+        setPetalGateOpen(!0);
+    },
     openPetalJournal = () => {
       setPetalBloomed(!0),
         window.setTimeout(() => {
@@ -13230,7 +13282,7 @@ function te() {
             children: [(0, _.jsx)(`span`, { children: `para` }), ` Ali`],
           }),
           (0, _.jsx)(`p`, {
-            children: `ocho eras guardadas como pequeños recuerdos`,
+            children: `siete eras guardadas y un secreto que cae del cielo`,
           }),
           (0, _.jsx)(`button`, {
             type: `button`,
@@ -13268,7 +13320,7 @@ function te() {
               }),
               (0, _.jsx)(`i`, {}),
               (0, _.jsx)(`small`, {
-                children: f.length.toString().padStart(2, `0`),
+                children: archiveAlbums.length.toString().padStart(2, `0`),
               }),
             ],
           }),
@@ -13378,7 +13430,7 @@ function te() {
           (0, _.jsx)(`nav`, {
             className: `era-rail`,
             "aria-label": `Todas las eras`,
-            children: f.map((t, n) =>
+            children: archiveAlbums.map((t, n) =>
               (0, _.jsxs)(
                 `button`,
                 {
@@ -13495,6 +13547,34 @@ function te() {
             }),
           ],
         }),
+      i &&
+        !o &&
+        !petalGateOpen &&
+        T.id !== `petal` &&
+        (0, _.jsxs)(`button`, {
+          type: `button`,
+          className: `falling-petal-entry`,
+          onClick: openPetalFromFalling,
+          "aria-label": `Abrir la entrada secreta del álbum petal`,
+          children: [
+            (0, _.jsxs)(`span`, {
+              className: `falling-petal-visual`,
+              "aria-hidden": `true`,
+              children: [
+                (0, _.jsx)(`i`, {}),
+                (0, _.jsx)(`b`, {}),
+                (0, _.jsx)(`em`, {}),
+              ],
+            }),
+            (0, _.jsxs)(`span`, {
+              className: `falling-petal-whisper`,
+              children: [
+                (0, _.jsx)(`small`, { children: `algo nuevo está cayendo` }),
+                (0, _.jsx)(`strong`, { children: `toca el pétalo` }),
+              ],
+            }),
+          ],
+        }),
       (0, _.jsxs)(`section`, {
         className: `petal-gate ${petalGateOpen ? `open` : ``} ${petalBloomed ? `bloomed` : ``}`,
         role: `dialog`,
@@ -13505,9 +13585,7 @@ function te() {
           (0, _.jsx)(`button`, {
             type: `button`,
             className: `petal-gate-close`,
-            onClick: () => {
-              setPetalGateOpen(!1), setPetalBloomed(!1);
-            },
+            onClick: closePetalGate,
             "aria-label": `Cerrar entrada`,
             tabIndex: petalGateOpen ? 0 : -1,
             children: `×`,
@@ -13575,7 +13653,7 @@ function te() {
           (0, _.jsx)(`button`, {
             type: `button`,
             className: `journal-backdrop`,
-            onClick: () => s(!1),
+            onClick: closeJournal,
             "aria-label": `Cerrar el álbum`,
             tabIndex: o ? 0 : -1,
           }),
@@ -13590,8 +13668,11 @@ function te() {
                 children: [
                   (0, _.jsxs)(`div`, {
                     children: [
-                      (0, _.jsxs)(`p`, {
-                        children: [`archivo `, e + 1, ` de `, f.length],
+                      (0, _.jsx)(`p`, {
+                        children:
+                          T.id === `petal`
+                            ? `archivo secreto · petal`
+                            : `archivo ${e + 1} de ${archiveAlbums.length}`,
                       }),
                       (0, _.jsx)(`h2`, { children: T.title }),
                       (0, _.jsx)(`span`, {
@@ -13604,7 +13685,7 @@ function te() {
                   }),
                   (0, _.jsx)(`button`, {
                     type: `button`,
-                    onClick: () => s(!1),
+                    onClick: closeJournal,
                     "aria-label": `Cerrar`,
                     children: `×`,
                   }),
@@ -13728,7 +13809,12 @@ function te() {
                                     src: y[le],
                                     alt: ``,
                                   }),
-                                (0, _.jsx)(`p`, { children: b[ce] }),
+                                (0, _.jsx)(`p`, {
+                                  children:
+                                    T.id === `petal`
+                                      ? petalStickerCaptions[n]
+                                      : b[ce],
+                                }),
                               ],
                             }),
                             (0, _.jsxs)(`div`, {
@@ -13769,7 +13855,7 @@ function te() {
               (0, _.jsx)(`nav`, {
                 className: `journal-era-switcher`,
                 "aria-label": `Cambiar de álbum`,
-                children: f.map((t, n) =>
+                children: archiveAlbums.map((t, n) =>
                   (0, _.jsxs)(
                     `button`,
                     {

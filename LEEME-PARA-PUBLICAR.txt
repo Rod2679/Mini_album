@@ -10,7 +10,7 @@ comandos.
    el contenido de esta carpeta.
    index.html debe quedar directamente en la raíz, no dentro de otra carpeta.
 4. En GitHub Desktop escribe un resumen, por ejemplo:
-   actualizar petal y su entrada especial
+   agregar el pétalo secreto de petal
 5. Presiona "Commit to main" y después "Push origin".
 6. Espera uno o dos minutos mientras GitHub Pages actualiza la página.
 7. Si todavía aparece la versión anterior, presiona Ctrl + F5 o ábrela en una
@@ -35,16 +35,18 @@ de lo que transmite.
 
 ENTRADA ESPECIAL DE PETAL
 
-Desliza hasta petal y toca su portada. Aparecerá una entrada negra y plateada
-con una flor naciendo bajo el concreto. Toca el pétalo central para abrir la
-playlist. La transición está preparada tanto para computadora como para
-celular.
+Petal ya no aparece en el carrusel normal de álbumes. Después de tocar
+"entrar y escuchar" verás caer un pétalo plateado en la pantalla. Tócalo y
+aparecerá la entrada negra y plateada con una flor naciendo bajo el concreto.
+Toca la flor central para abrir la playlist secreta. La transición está
+preparada tanto para computadora como para celular.
 
 IMÁGENES
 
 Los 11 personajes que enviaste están incluidos dentro de la carpeta stickers.
-Cada canción muestra uno en miniatura y, al seleccionarla, aparece dentro de su
-tarjeta romántica. Algunas canciones usan dos personajes.
+En petal ya no aparecen al azar: cada canción tiene un Mugsy elegido según su
+estado de ánimo, como el pensativo para las señales de alerta, el del beso para
+kiss me y el que canta para big feelings.
 
 IMPORTANTE: sube también la carpeta stickers completa. Si solamente reemplazas
 index.html, los personajes no podrán aparecer.
